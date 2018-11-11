@@ -13,4 +13,3 @@ Go to [Facebook Developer Console](https://developers.facebook.com) and create a
 ## Note OAuth client ID and secret values
 Go to Basic project settings and not App ID and Secret values:
 ![facebook console - app id and secret](https://user-images.githubusercontent.com/270567/48319639-3c9c8500-e621-11e8-870e-3ae69b006fa5.png)
-![google oauth client id and secret](https://user-images.githubusercontent.com/270567/48319188-c77a8100-e61b-11e8-8731-b3f585330f7f.png)
