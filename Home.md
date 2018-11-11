@@ -45,8 +45,8 @@ This repository contains two sets of deployment settings:
 You need to update ```serverless.deployment.private.yml``` by specifying the following:
 
 - [[AWS IoT Endpoint|[Configuration]-IoT-Endpoint]]
-- [[Google Authentication|[Configuration]-Google-Authentication]]
-- [[Facebook Authentication|[Configuration]-Facebook-Authentication]]
+- [[Google Authentication Settings|[Configuration]-Google-Authentication]]
+- [[Facebook Authentication Settings|[Configuration]-Facebook-Authentication]]
 
 ### Deploy private TWAIN Cloud stages
 It is possible to have multiple TWAIN Cloud **stages**. *Stage* is an independent copy
