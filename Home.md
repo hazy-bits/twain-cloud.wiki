@@ -56,11 +56,11 @@ It is common to have  *dev* and *prod* stages.
 Run the following commands to deploy TWAIN Cloud to the appropriate stage:
 
 ```
-npm run deploy-dev
+npm run deploy-private-dev
 ```
 or
 ```
-npm run deploy-prod
+npm run deploy-private-prod
 ```
  
  
